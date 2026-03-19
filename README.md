@@ -24,19 +24,38 @@
 
 ---
 
-## 🧩 System Design Approach
+## 🧩 How I Design Scalable Systems
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ashishps1/awesome-system-design-resources/main/images/system-design.png" width="700"/>
-</p>
+I build backend systems with a strong focus on **performance, scalability, and real-time capabilities**.
 
-I design systems with:
+```
+Clients (Web / Mobile)
+        │
+        ▼
+API Layer (REST / GraphQL)
+        │
+        ▼
+Backend Services
+(Node.js / NestJS / Laravel)
+        │
+ ┌──────┼────────┬──────────┐
+ ▼      ▼        ▼          ▼
+Cache   DB       Queue      Realtime
+Redis   SQL/NoSQL RabbitMQ  Socket.io
+        │
+        ▼
+External Integrations
+(Payments, Webhooks, Web3, APIs)
+```
 
-* Event-driven architecture (RabbitMQ, queues)
-* Scalable APIs (REST + GraphQL)
-* Real-time communication layers
-* Optimized database strategies (SQL + NoSQL hybrid)
-* Secure and fault-tolerant infrastructure
+### ⚙️ Core Principles I Follow
+
+* **Scalable Architecture** → Microservices & modular design
+* **Event-Driven Systems** → RabbitMQ, queues, async processing
+* **Real-Time First** → WebSockets, live updates, streaming
+* **Optimized Data Layer** → SQL + NoSQL hybrid approach
+* **Resilience & Reliability** → retries, logging, monitoring
+* **Security by Design** → JWT, OAuth2, HMAC, rate limiting
 
 ---
 
